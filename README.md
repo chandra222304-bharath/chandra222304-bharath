@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**chandra222304-bharath/chandra222304-bharath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋 I'm Bharath Chandra
 
-Here are some ideas to get you started:
+### 💻 Full Stack Developer | Problem Solver | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a passionate developer who enjoys building interactive, scalable, and user-friendly web applications. I love exploring new technologies, solving problems, and turning ideas into practical solutions.
+
+- 🔭 Building full-stack web applications.
+- 🌱 Continuously learning new technologies and development practices.
+- 💡 Interested in Web Development, Backend Engineering, and DSA.
+- 🎯 Focused on writing clean, efficient, and maintainable code.
+
+### 🛠️ Tech Stack
+
+**Frontend**
+- HTML5, CSS3, JavaScript
+- React.js
+
+**Backend**
+- Java
+- Python
+- Django
+- Spring Boot
+
+**Database**
+- MySQL
+- SQLite
+- SQL
+
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- REST APIs
+
+### 🚀 Featured Projects
+
+- **EduTrack** – Student Management System with role-based authentication and student record management.
+- **TaskFlow** – Task Management System built using Python, Django, and SQLite.
+- **LRU Cache** – Cache management implementation with Least Recently Used eviction logic.
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chandra222304-bharath&show_icons=true&theme=tokyonight)
+
+### 🌐 Let's Connect
+
+- LinkedIn: https://www.linkedin.com/in/bharath-chandra-166157277/
+
+---
+⭐ Thanks for visiting my profile!
