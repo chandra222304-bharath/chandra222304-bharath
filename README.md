@@ -38,12 +38,6 @@ I'm a passionate developer who enjoys building interactive, scalable, and user-f
 - **TaskFlow** – Task Management System built using Python, Django, and SQLite.
 - **LRU Cache** – Cache management implementation with Least Recently Used eviction logic.
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chandra222304-bharath&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chandra222304-bharath&layout=compact&theme=tokyonight)
-
 ### 🌐 Let's Connect
 
 - LinkedIn: https://www.linkedin.com/in/bharath-chandra-166157277/
