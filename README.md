@@ -46,7 +46,7 @@ I'm a passionate developer who enjoys building interactive, scalable, and user-f
 
 ### 🌐 Let's Connect
 
-- LinkedIn: https://www.linkedin.com/in/bharath-chandra-166157277/
+- LinkedIn: https://www.linkedin.com/in/bharath-chandra-bandari/
 
 ---
 ⭐ Thanks for visiting my profile!
